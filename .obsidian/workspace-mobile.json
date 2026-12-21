@@ -8,20 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "23233c28e25f13f1",
+            "id": "3e54a58e4535a1d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-06-wall.md",
+                "file": "_posts/2026-12-15-更多的改造.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-06-wall"
+              "title": "2026-12-15-更多的改造"
+            }
+          },
+          {
+            "id": "e596111843e86e89",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_posts/2026-12-21-dream.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-21-dream"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -51,7 +66,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "guita",
             "matchingCase": true,
             "explainSearch": false,
             "collapseAll": false,
@@ -88,7 +103,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "96bba74f281ee4a1",
@@ -157,17 +172,20 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "23233c28e25f13f1",
+  "active": "e596111843e86e89",
   "lastOpenFiles": [
+    "_posts/2026-12-15-更多的改造.md",
+    "_posts/2026-12-21-dream.md",
+    "_posts/2023-10-13-guitar.md",
     "_posts/2026-11-28-doodleDay3.md",
-    "assets/images/2026/11/20261128.jpg",
     "_posts/2026-12-06-wall.md",
+    "_posts/2026-11-24-half-offline.md",
     "_posts/2026-11-26-electronic.md",
+    "assets/images/2026/11/20261128.jpg",
     "_posts/2026-11-18-doodleDay2.md",
     "assets/images/2026/11/20261126.jpeg",
     "_posts/2026-11-21-better.md",
     "_posts/2026-11-22-illusions.md",
-    "_posts/2026-11-24-half-offline.md",
     "_posts/2026-11-25.md",
     "assets/images/2026/11/20261121.jpeg",
     "_posts/2026-11-17-doodleDay1.md",
@@ -188,8 +206,6 @@
     "assets/Templates/Frontmatter.md",
     "assets/Templates/Quote.md",
     "_posts/2026-11-12-inferiority.md",
-    "_posts/2026-11-11-new-toy.md",
-    "_posts/2026-11-09-drawing.md",
     "assets/Templates",
     "archive.html",
     "assets/images/2020/5/TheManInTheMaze.jpg",
